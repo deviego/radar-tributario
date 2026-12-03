@@ -154,6 +154,29 @@ window.RADAR = {
       msg: "Oi! Vi a página do Radar 2027 para lojas de roupa e quero ver a conta da minha loja."
     },
 
+    restaurante: {
+      nome: "Restaurantes", rotulo: "restaurante", masc: true, icone: "prato",
+      card: "Prato e cerveja vão pagar imposto diferente.",
+      h1: "No mesmo pedido, o prato e a cerveja|vão pagar imposto diferente.",
+      sub: "Bares e restaurantes têm regime próprio na Reforma Tributária: redução de 40% na CBS e no IBS para o que é preparado na casa, e nenhuma redução para a bebida alcoólica. O Radar 2027 separa a conta do seu cardápio com o motor de cálculo oficial.",
+      frase: "Quem precifica o cardápio inteiro com a mesma conta paga a mais num lado e cobra a menos no outro.",
+      vazamentos: [
+        ["Cardápio inteiro com a mesma conta",
+         "A redução de 40% vale para a comida preparada na casa e para bebida não alcoólica preparada aí. Bebida alcoólica e produto só revendido ficam de fora. Preço igual para tudo esconde onde a margem some.",
+         "Quanto do seu faturamento vem de bebida alcoólica?"],
+        ["Crédito de insumo que fica parado",
+         "No regime regular, o imposto pago em insumos, gás, energia e equipamentos vira crédito. No Simples puro, não vira. A escolha entre puro e híbrido pesa direto no custo do prato.",
+         "Você sabe quanto compra de fornecedor fora do Simples?"],
+        ["Cliente empresa que não abate nada",
+         "A lei proíbe que a empresa que compra a refeição aproveite crédito da CBS e do IBS. Evento, almoço corporativo e contrato de refeição vão ser negociados com essa conta na mesa.",
+         "Quanto do seu movimento vem de empresa, evento ou encomenda?"]
+      ],
+      sim: { rot: "Compras mensais de insumos, bebidas, gás, energia e manutenção", ex: 45000 },
+      chat: { q: "Tenho um restaurante no Simples e metade do faturamento é bebida. A redução de 40% vale pra tudo?",
+        a: ["Não vale para tudo, e isso muda o seu preço:", "A redução de 40% é para a comida preparada na casa e para bebida não alcoólica preparada aí.", "Bebida alcoólica fica sem redução.", "No Simples puro essa diferença fica dentro do DAS; no híbrido ela aparece direto na sua apuração.", "Me manda o faturamento separado entre comida e bebida que eu rodo as duas contas na calculadora oficial."] },
+      msg: "Oi! Vi a página do Radar 2027 para restaurantes e quero ver a conta do meu."
+    },
+
     servicos: {
       nome: "Serviços B2B", rotulo: "empresa de serviços", icone: "pasta",
       card: "Seu cliente PJ vai escolher fornecedor pelo crédito.",

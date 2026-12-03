@@ -13,6 +13,7 @@
     peso: '<path d="M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12"/>',
     casa: '<path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/>',
     cabide: '<path d="M12 7a2 2 0 1 1 2-2M12 7v2L3 16h18l-9-7"/>',
+    prato: '<path d="M3 14h18M5 14a7 7 0 0 1 14 0M12 5v2M4 18h16"/>',
     pasta: '<path d="M4 7h16v12H4zM9 7V5h6v2M4 12h16"/>',
     wa: '<path d="M20 11.6A8.4 8.4 0 0 1 7.6 19L3 20l1.1-4.4A8.4 8.4 0 1 1 20 11.6z"/>',
     seta: '<path d="M5 12h14M13 6l6 6-6 6"/>',
@@ -36,7 +37,7 @@
 
   const pilha = s => `
     <section class="band" id="vazamentos"><div class="wrap">
-      <h2>Três lugares onde ${s.nome === "Contabilidade" ? "o seu escritório" : "a sua " + esc(s.rotulo)} pode deixar dinheiro na mesa <span class="t2">em 2027.</span></h2>
+      <h2>Três lugares onde ${s.nome === "Contabilidade" ? "o seu escritório" : (s.masc ? "o seu " : "a sua ") + esc(s.rotulo)} pode deixar dinheiro na mesa <span class="t2">em 2027.</span></h2>
       <div class="pilha" id="pilha">${s.vazamentos.map((v, i) => `
         <article class="folha"><div class="n">${i + 1}</div><div><h3>${esc(v[0])}</h3><p>${esc(v[1])}</p></div>
         <div class="pergunta"><b>Pergunta para hoje:</b> ${esc(v[2])}</div></article>`).join("")}
@@ -81,7 +82,7 @@
   const assistente = s => `
     <section class="band" id="assistente"><div class="wrap" style="text-align:center">
       <h2>Pergunte como perguntaria <span class="t2">ao seu contador.</span></h2>
-      <p class="lead" style="margin:14px auto 0">O assistente responde no contexto da sua ${esc(s.rotulo)} e, no Pro e no Plus, faz a conta no motor oficial.</p>
+      <p class="lead" style="margin:14px auto 0">O assistente responde no contexto ${s.masc ? "do seu" : "da sua"} ${esc(s.rotulo)} e, no Pro e no Plus, faz a conta no motor oficial.</p>
       <div class="chat" style="text-align:left"><div class="msgs" id="msgs"></div>
         <div class="campo-ia" aria-hidden="true"><span>Pergunte sobre CBS, IBS, Simples ou suas notas…</span><span class="enviar">${svg("seta", 16)}</span></div></div>
       <p class="small" style="margin-top:12px">Exemplo de conversa.</p>
@@ -145,7 +146,7 @@
           <span class="tag appear"><i></i>Reforma Tributária · ${esc(s.nome)}</span>
           <h1 class="appear" style="--d:.08s">${dois(s.h1)}</h1>
           <p class="lead appear" style="--d:.16s">${esc(s.sub)}</p>
-          <div class="acts appear" style="--d:.24s">${btnWA(s.msg, "Ver a conta da minha " + alvo)}<a class="btn btn-white" href="#simulador">Simular agora</a></div>
+          <div class="acts appear" style="--d:.24s">${btnWA(s.msg, (s.masc ? "Ver a conta do meu " : "Ver a conta da minha ") + alvo)}<a class="btn btn-white" href="#simulador">Simular agora</a></div>
           ${prazos()}
         </div>
         ${status(s.nome)}
@@ -160,7 +161,7 @@
       <section class="hero"><div class="wrap grid">
         <div>
           <span class="tag appear"><i></i>A CBS começa em 1º de janeiro de 2027</span>
-          <h1 class="troca appear" style="--d:.08s">Sua <span class="janela"><span class="fita">${["academia", "imobiliária", "loja", "empresa", "contabilidade", "academia"].map(w => `<span>${w}</span>`).join("")}</span></span><br><span class="t2">já sabe quanto vai pagar em 2027?</span></h1>
+          <h1 class="troca appear" style="--d:.08s">Sua <span class="janela"><span class="fita">${["academia", "imobiliária", "empresa", "contabilidade", "academia"].map(w => `<span>${w}</span>`).join("")}</span></span><br><span class="t2">já sabe quanto vai pagar em 2027?</span></h1>
           <p class="lead appear" style="--d:.16s">PIS e Cofins saem em janeiro, a CBS entra, e o Senado só fecha a alíquota em 15 de dezembro. O Radar 2027 usa o motor de cálculo que a Receita abriu em código aberto e entrega a conta do seu negócio numa IA que fala a sua língua.</p>
           <div class="acts appear" style="--d:.24s">${btnWA(MSG_GERAL, "Ver a minha conta")}<a class="btn btn-white" href="#setores">Escolher meu setor</a></div>
           ${prazos()}
