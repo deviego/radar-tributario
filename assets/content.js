@@ -6,7 +6,7 @@
 window.RADAR = {
   config: {
     marca: "Radar 2027",
-    whatsapp: "",            /* ← coloque o número com DDI e DDD, só dígitos. Ex.: 5511999999999 */
+    whatsapp: "5521983120826",  /* DDI + DDD + número, só dígitos */
     aliquotaCBS: 0.113,      /* referência proposta pelo TCU para 2027; o Senado decide até 15/12/2026 */
     inicioCBS: "2027-01-01T00:00:00-03:00",
     prazos: [
