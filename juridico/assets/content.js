@@ -8,7 +8,7 @@ window.RADAR = {
   statusTitulo: "Caso em andamento",
   config: {
     marca: "Radar Jurídico",
-    whatsapp: "5521983120826",
+    whatsapp: "5521983120628",
     aliquotaCBS: 0.113,          /* referência proposta pelo TCU para 2027; o Senado decide até 15/12/2026 */
     reducaoAdv: 0.30,            /* LC 214/2025, art. 127: redução de 30% para a advocacia e outras profissões regulamentadas */
     pisCofinsPresumido: 0.0365,  /* PIS 0,65% + Cofins 3% no Lucro Presumido (cumulativo) */
