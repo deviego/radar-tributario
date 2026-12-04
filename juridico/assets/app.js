@@ -125,7 +125,10 @@
           <div class="preco">${p.preco}<small>${p.periodo}</small></div>
           <p class="para">${esc(p.para)}</p>
           <ul>${p.itens.map(i => `<li>${esc(i)}</li>`).join("")}</ul>
-          ${btnWA(`${msg} Tenho interesse no plano ${p.nome}.`, "Quero o " + p.nome, p.destaque ? "btn-dark" : "btn-soft")}
+          ${p.checkout
+            ? `<a class="btn btn-dark" href="${esc(p.checkout)}" target="_blank" rel="noopener">Comprar o ${esc(p.nome)}</a>
+               <a class="btn-link" href="${wa(`${msg} Tenho uma dúvida sobre o plano ${p.nome}.`)}" target="_blank" rel="noopener">${svg("wa", 15)}Tirar dúvida no WhatsApp</a>`
+            : btnWA(`${msg} Tenho interesse no plano ${p.nome}.`, "Quero o " + p.nome, p.destaque ? "btn-dark" : "btn-soft")}
         </article>`).join("")}
       </div>
     </div></section>`;

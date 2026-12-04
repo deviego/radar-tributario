@@ -166,6 +166,8 @@
 .plano li{display:grid;grid-template-columns:18px 1fr;gap:10px}
 .plano li::before{content:"";width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--ok-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23009c2a' stroke-width='3.2' stroke-linecap='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/10px no-repeat}
 .plano .btn{margin-top:auto;width:100%}
+.plano .btn-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;margin-top:-6px;font-size:14px;color:var(--ink2);text-decoration:none}
+.plano .btn-link:hover{color:var(--ink)}
 @media(max-width:960px){.planos{grid-template-columns:1fr;max-width:520px;margin-inline:auto}}
 
 /* ── SETORES (início) ───────────────────────────── */

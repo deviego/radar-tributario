@@ -33,13 +33,14 @@ window.RADAR = {
   ],
 
   planos: [
-    { id: "basico", nome: "Básico", preco: "R$ 97", periodo: "pagamento único",
+    { id: "basico", nome: "Básico", preco: "R$ 69,90", periodo: "pagamento único",
+      checkout: "",  /* link do checkout da Kiwify; vazio = botão vai para o WhatsApp */
       para: "Para o advogado que quer responder sobre a reforma hoje, na IA que já usa.",
       itens: [
-        "Skill jurídica da sua área para colar no ChatGPT, Claude, Gemini ou outra IA",
-        "Roteiro de consulta da reforma (CBS, IBS e ITCMD) com os artigos de referência",
-        "Modelos de cláusula de reequilíbrio tributário para contratos que atravessam 2027 a 2033",
-        "Checklist do que revisar no próprio escritório: regime, preço dos honorários e contratos"
+        "Skill jurídica da reforma: CBS, IBS, Simples híbrido, ITCMD e contratos até 2033 (arquivo .md)",
+        "Agente pronto para o ChatGPT, Claude ou Gemini, com a ficha do seu escritório",
+        "Tutorial em PDF: que dados juntar, qual modelo usar e como montar em 20 minutos",
+        "Respostas com artigo citado, conta mostrada e redação de cláusula a pedido"
       ] },
     { id: "pro", nome: "Pro", preco: "R$ 270,90", periodo: "/mês", destaque: true,
       para: "Para o escritório que quer a conta oficial e a lei citada no mesmo lugar.",

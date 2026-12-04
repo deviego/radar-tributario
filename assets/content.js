@@ -17,13 +17,14 @@ window.RADAR = {
   },
 
   planos: [
-    { id: "basico", nome: "Básico", preco: "R$ 97", periodo: "pagamento único",
+    { id: "basico", nome: "Básico", preco: "R$ 69,90", periodo: "pagamento único",
+      checkout: "",  /* link do checkout da Kiwify; vazio = botão vai para o WhatsApp */
       para: "Para quem quer entender a própria conta hoje, na IA que já usa.",
       itens: [
-        "Skill tributária do seu setor para colar no ChatGPT, Claude, Gemini ou outra IA",
-        "Regras da CBS e do IBS que valem para o seu tipo de negócio, em português simples",
-        "Roteiro de perguntas para levar ao seu contador",
-        "Checklist do que revisar em preço, contrato e nota antes de 2027"
+        "Skill da Reforma Tributária com as regras do seu setor (arquivo .md)",
+        "Agente pronto para o ChatGPT, Claude ou Gemini, com a ficha da sua empresa",
+        "Tutorial em PDF: que dados juntar, qual modelo usar e como montar em 20 minutos",
+        "Contas mostradas, lei citada e prazos de 2027 em português simples"
       ] },
     { id: "pro", nome: "Pro", preco: "R$ 270,90", periodo: "/mês", destaque: true,
       para: "Para quem quer a conta oficial, nota por nota, sem instalar nada.",
