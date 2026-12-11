@@ -33,7 +33,7 @@ window.RADAR = {
 
   planos: [
     { id: "basico", nome: "Básico", preco: "R$ 9,90", periodo: "pagamento único",
-      checkout: "",  /* link do checkout da Kiwify; vazio = botão vai para o WhatsApp */
+      checkout: "https://pay.kiwify.com.br/Y9I1hAj",  /* checkout Kiwify; vazio = botão vai para o WhatsApp */
       para: "Para o advogado que quer responder sobre a reforma hoje, na IA que já usa.",
       itens: [
         "Skill jurídica da reforma: CBS, IBS, Simples híbrido, ITCMD e contratos até 2033 (arquivo .md)",
@@ -42,6 +42,7 @@ window.RADAR = {
         "Respostas com artigo citado, conta mostrada e redação de cláusula a pedido"
       ] },
     { id: "pro", nome: "Pro", preco: "R$ 69,90", periodo: "/mês", destaque: true,
+      checkout: "https://pay.kiwify.com.br/GTM0xel",
       para: "Para o escritório que quer a conta oficial e a lei citada no mesmo lugar.",
       itens: [
         "Tudo do Básico",

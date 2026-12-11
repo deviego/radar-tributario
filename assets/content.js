@@ -17,7 +17,7 @@ window.RADAR = {
 
   planos: [
     { id: "basico", nome: "Básico", preco: "R$ 9,90", periodo: "pagamento único",
-      checkout: "",  /* link do checkout da Kiwify; vazio = botão vai para o WhatsApp */
+      checkout: "https://pay.kiwify.com.br/JtlAlaM",  /* checkout Kiwify; vazio = botão vai para o WhatsApp */
       para: "Para quem quer entender a própria conta hoje, na IA que já usa.",
       itens: [
         "Skill da Reforma Tributária com as regras do seu setor (arquivo .md)",
@@ -26,6 +26,7 @@ window.RADAR = {
         "Contas mostradas, lei citada e prazos de 2027 em português simples"
       ] },
     { id: "pro", nome: "Pro", preco: "R$ 69,90", periodo: "/mês", destaque: true,
+      checkout: "https://pay.kiwify.com.br/GTM0xel",
       para: "Para quem quer a conta oficial, nota por nota, sem instalar nada.",
       itens: [
         "Tudo do Básico",
