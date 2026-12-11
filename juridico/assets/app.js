@@ -67,7 +67,7 @@
             <span class="chip" id="simMes">R$ 0/mês</span></div>
           <div class="legenda"><span><i class="l1"></i>CBS 2027, com redução de 30% e crédito</span><span><i class="l2"></i>PIS/Cofins hoje (Lucro Presumido)</span></div>
           <div class="plot" id="plot"><svg viewBox="0 0 840 380" role="img" aria-label="CBS acumulada em 2027 comparada ao PIS/Cofins de hoje"></svg><div class="tip"></div></div>
-          <p class="premissas">Estimativa: CBS = honorários × 11,3% × 70% − despesas com crédito × 11,3%; PIS/Cofins = honorários × 3,65% (Lucro Presumido, regime cumulativo). 11,3% é a alíquota de referência proposta pelo TCU para 2027 (o Senado decide até 15/12/2026). Não inclui IBS, ISS, IRPJ e CSLL, nem o Simples Nacional, em que a CBS fica dentro do DAS. A conta oficial roda no motor da calculadora no plano Pro.</p>
+          <p class="premissas">Estimativa: CBS = honorários × 10,5% × 70% − despesas com crédito × 10,5%; PIS/Cofins = honorários × 3,65% (Lucro Presumido, regime cumulativo). 10,5% é a alíquota de referência da CBS para 2027 fixada pelo Senado (Resolução nº 61/2026). Não inclui IBS, ISS, IRPJ e CSLL, nem o Simples Nacional, em que a CBS fica dentro do DAS. A conta oficial roda no motor da calculadora no plano Pro.</p>
         </div>
       </div>
     </div></section>`;
@@ -148,7 +148,7 @@
     <footer><div class="wrap">
       <div class="links">${Object.entries(D.setores).map(([id, s]) => `<a href="#${id}">${esc(s.nome)}</a>`).join("")}</div>
       <p>${C.marca} é um produto independente, sem vínculo com a Receita Federal ou com a OAB. Usamos o código aberto da Calculadora de Tributos publicado pela Receita Federal (licença MIT) e a base aberta de legislação ctresb/leis, cujos textos são informativos e não substituem o Diário Oficial.</p>
-      <p>A ferramenta apoia o trabalho do advogado e não substitui a sua análise. Os números desta página são estimativas com base na LC 214/2025 e na alíquota de referência da CBS proposta pelo TCU para 2027.</p>
+      <p>A ferramenta apoia o trabalho do advogado e não substitui a sua análise. Os números desta página são estimativas com base na LC 214/2025 e na alíquota de referência da CBS de 10,5% fixada pelo Senado para 2027.</p>
     </div></footer>
     <div class="fixo-wa">${btnWA(msg, "Falar no WhatsApp")}</div>`;
 

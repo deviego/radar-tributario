@@ -63,7 +63,7 @@
             <span class="chip" id="simMes">R$ 0/mês</span></div>
           <div class="legenda"><span><i class="l1"></i>Seus fornecedores</span><span><i class="l2"></i>Se 100% fossem fora do Simples</span></div>
           <div class="plot" id="plot"><svg viewBox="0 0 840 380" role="img" aria-label="Crédito de CBS acumulado ao longo de 2027"></svg><div class="tip"></div></div>
-          <p class="premissas">Estimativa: compras × parte de fornecedores fora do Simples × 11,3%, a alíquota de referência proposta pelo TCU para 2027 (o Senado decide até 15/12/2026). Não considera reduções do seu setor, IBS nem compras sem direito a crédito. A conta oficial, nota por nota, roda no motor da calculadora no plano Pro.</p>
+          <p class="premissas">Estimativa: compras × parte de fornecedores fora do Simples × 10,5%, a alíquota de referência da CBS para 2027 fixada pelo Senado (Resolução nº 61/2026). Não considera reduções do seu setor, IBS nem compras sem direito a crédito. A conta oficial, nota por nota, roda no motor da calculadora no plano Pro.</p>
         </div>
       </div>
     </div></section>`;
@@ -136,7 +136,7 @@
     <footer><div class="wrap">
       <div class="links">${Object.entries(D.setores).map(([id, s]) => `<a href="#${id}">${esc(s.nome)}</a>`).join("")}</div>
       <p>${C.marca} é um produto independente e não tem vínculo com a Receita Federal. Usamos o código aberto da Calculadora de Tributos publicado pela Receita Federal sob licença MIT.</p>
-      <p>Os números desta página são estimativas ilustrativas com base na LC 214/2025 e na alíquota de referência da CBS proposta pelo TCU para 2027. Não substituem a análise do seu contador.</p>
+      <p>Os números desta página são estimativas ilustrativas com base na LC 214/2025 e na alíquota de referência da CBS de 10,5% fixada pelo Senado para 2027. Não substituem a análise do seu contador.</p>
     </div></footer>
     <div class="fixo-wa">${btnWA(msg, "Falar no WhatsApp")}</div>`;
 
@@ -165,7 +165,7 @@
         <div>
           <span class="tag appear"><i></i>A CBS começa em 1º de janeiro de 2027</span>
           <h1 class="troca appear" style="--d:.08s">Sua <span class="janela"><span class="fita">${["academia", "imobiliária", "empresa", "contabilidade", "academia"].map(w => `<span>${w}</span>`).join("")}</span></span><br><span class="t2">já sabe quanto vai pagar em 2027?</span></h1>
-          <p class="lead appear" style="--d:.16s">PIS e Cofins saem em janeiro, a CBS entra, e o Senado só fecha a alíquota em 15 de dezembro. O Radar 2027 usa o motor de cálculo que a Receita abriu em código aberto e entrega a conta do seu negócio numa IA que fala a sua língua.</p>
+          <p class="lead appear" style="--d:.16s">PIS e Cofins saem em janeiro e a CBS entra com alíquota de referência de 10,5%, fixada pelo Senado. O Radar 2027 usa o motor de cálculo que a Receita abriu em código aberto e entrega a conta do seu negócio numa IA que fala a sua língua.</p>
           <div class="acts appear" style="--d:.24s">${btnWA(MSG_GERAL, "Ver a minha conta")}<a class="btn btn-white" href="#setores">Escolher meu setor</a></div>
           ${prazos()}
         </div>

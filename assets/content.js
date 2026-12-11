@@ -7,10 +7,9 @@ window.RADAR = {
   config: {
     marca: "Radar 2027",
     whatsapp: "5521983120628",  /* DDI + DDD + número, só dígitos */
-    aliquotaCBS: 0.113,      /* referência proposta pelo TCU para 2027; o Senado decide até 15/12/2026 */
+    aliquotaCBS: 0.105,      /* referência fixada pelo Senado para 2027 (Resolução nº 61/2026) */
     inicioCBS: "2027-01-01T00:00:00-03:00",
     prazos: [
-      { data: "2026-12-15T23:59:59-03:00", rot: "Senado fixa a alíquota da CBS" },
       { data: "2026-12-20T23:59:59-03:00", rot: "Último dia para o Simples desistir do híbrido" },
       { data: "2027-01-01T00:00:00-03:00", rot: "CBS começa a ser cobrada" }
     ]
@@ -56,8 +55,8 @@ window.RADAR = {
      "Ótimo, o Radar trabalha a favor dele. O Básico te dá as perguntas certas para levar na próxima conversa; o Pro dá a ele a conta oficial nota por nota, sem retrabalho. A decisão final continua sendo sua com o seu contador."],
     ["IA não erra conta de imposto?",
      "Pode errar, por isso a gente separa as coisas. No Básico a IA explica as regras e mostra o raciocínio, sempre avisando quando é estimativa. No Pro e no Plus quem calcula é o motor oficial, e a IA só explica o resultado."],
-    ["E se a alíquota mudar no dia 15 de dezembro?",
-     "A alíquota de 2027 só fica definida quando o Senado votar. Nos planos mensais, as tabelas são atualizadas conforme as publicações oficiais. As estimativas desta página usam a proposta do TCU e dizem isso em cada número."],
+    ["Qual é a alíquota da CBS em 2027?",
+     "O Senado fixou a alíquota de referência em 10,5% (Resolução nº 61/2026). Na alíquota padrão, são 10,4% de CBS e 0,1% de IBS em 2027 e 2028. Ela será revista para 2028; nos planos mensais, as tabelas acompanham as publicações oficiais."],
     ["Quanto tempo leva para começar?",
      "O Básico é entregue logo após o pagamento. Pro e Plus começam com uma conversa de diagnóstico no WhatsApp; o prazo de implantação a gente combina na conversa, depois de ver o seu sistema."]
   ],

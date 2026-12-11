@@ -9,12 +9,11 @@ window.RADAR = {
   config: {
     marca: "Radar Jurídico",
     whatsapp: "5521983120628",
-    aliquotaCBS: 0.113,          /* referência proposta pelo TCU para 2027; o Senado decide até 15/12/2026 */
+    aliquotaCBS: 0.105,          /* referência fixada pelo Senado para 2027 (Resolução nº 61/2026) */
     reducaoAdv: 0.30,            /* LC 214/2025, art. 127: redução de 30% para a advocacia e outras profissões regulamentadas */
     pisCofinsPresumido: 0.0365,  /* PIS 0,65% + Cofins 3% no Lucro Presumido (cumulativo) */
     inicioCBS: "2027-01-01T00:00:00-03:00",
     prazos: [
-      { data: "2026-12-15T23:59:59-03:00", rot: "Senado fixa a alíquota da CBS" },
       { data: "2026-12-20T23:59:59-03:00", rot: "Último dia para o Simples desistir do híbrido" }
     ]
   },
@@ -73,8 +72,8 @@ window.RADAR = {
      "É a Calculadora de Tributos que a Receita Federal publicou em código aberto, sob licença MIT. O Radar Jurídico é independente e não tem vínculo com a Receita Federal."],
     ["Serve para o meu próprio escritório?",
      "Sim. A advocacia tem redução de 30% na CBS e no IBS (LC 214/2025, art. 127), mas a conta muda bastante conforme o regime. O simulador desta página mostra a diferença entre o PIS/Cofins de hoje e a CBS de 2027 para os seus honorários."],
-    ["E a alíquota que o Senado ainda vai definir?",
-     "As estimativas desta página usam a alíquota de referência proposta pelo TCU para 2027 e dizem isso em cada número. Nos planos mensais, as tabelas acompanham as publicações oficiais."],
+    ["Qual é a alíquota da CBS em 2027?",
+     "O Senado fixou a alíquota de referência em 10,5% (Resolução nº 61/2026), abaixo dos 11,3% calculados pelo TCU. As estimativas desta página já usam esse valor. Nos planos mensais, as tabelas acompanham as publicações oficiais."],
     ["Quanto tempo leva para começar?",
      "O Básico é entregue logo após o pagamento. Pro e Plus começam com uma conversa curta no WhatsApp para entender a sua área e o seu sistema."]
   ],
