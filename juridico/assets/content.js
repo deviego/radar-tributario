@@ -33,7 +33,7 @@ window.RADAR = {
   ],
 
   planos: [
-    { id: "basico", nome: "Básico", preco: "R$ 69,90", periodo: "pagamento único",
+    { id: "basico", nome: "Básico", preco: "R$ 9,90", periodo: "pagamento único",
       checkout: "",  /* link do checkout da Kiwify; vazio = botão vai para o WhatsApp */
       para: "Para o advogado que quer responder sobre a reforma hoje, na IA que já usa.",
       itens: [
@@ -42,7 +42,7 @@ window.RADAR = {
         "Tutorial em PDF: que dados juntar, qual modelo usar e como montar em 20 minutos",
         "Respostas com artigo citado, conta mostrada e redação de cláusula a pedido"
       ] },
-    { id: "pro", nome: "Pro", preco: "R$ 270,90", periodo: "/mês", destaque: true,
+    { id: "pro", nome: "Pro", preco: "R$ 69,90", periodo: "/mês", destaque: true,
       para: "Para o escritório que quer a conta oficial e a lei citada no mesmo lugar.",
       itens: [
         "Tudo do Básico",
@@ -52,7 +52,7 @@ window.RADAR = {
         "Gerador de cláusulas e de rascunho de parecer com as fontes anexadas",
         "Conferência das notas do cliente (CST e cClassTrib)"
       ] },
-    { id: "plus", nome: "Plus", preco: "R$ 498", periodo: "/mês",
+    { id: "plus", nome: "Plus", preco: "R$ 270", periodo: "/mês",
       para: "Para o escritório que quer transformar a reforma em carteira recorrente.",
       itens: [
         "Tudo do Pro",
